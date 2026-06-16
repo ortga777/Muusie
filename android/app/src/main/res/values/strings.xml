@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muusie</string>
+    <string name="player">Player</string>
+    <string name="library">Biblioteca</string>
+    <string name="download">Baixar</string>
+    <string name="playlists">Playlists</string>
+    <string name="search_music">Pesquisar músicas</string>
+    <string name="no_music">Nenhuma música baixada</string>
+    <string name="album_art">Capa do álbum</string>
+    <string name="play_pause">Play/Pause</string>
+    <string name="previous">Anterior</string>
+    <string name="next">Próxima</string>
+    <string name="volume">Volume</string>
+    <string name="search_youtube">Pesquisar no YouTube</string>
+    <string name="search">Pesquisar</string>
+    <string name="search_to_download">Pesquise e baixe músicas do YouTube</string>
+    <string name="create_playlist">Criar Playlist</string>
+    <string name="no_playlists">Nenhuma playlist criada</string>
+</resources>
