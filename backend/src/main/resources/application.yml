@@ -44,6 +44,10 @@ app:
     storage-path: ./downloads
   api:
     base-url: http://localhost:8080
+  jwt:
+    secret: "change-me-to-a-strong-secret-at-least-32-chars"
+    expiration-ms: 3600000
+
 
 # Logging Configuration
 logging:

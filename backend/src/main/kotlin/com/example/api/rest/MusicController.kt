@@ -16,6 +16,7 @@ import org.springframework.web.bind.annotation.*
 @AllArgsConstructor
 @CrossOrigin(origins = ["*"])
 class MusicController(
+
     private val musicService: MusicService
 ) {
     

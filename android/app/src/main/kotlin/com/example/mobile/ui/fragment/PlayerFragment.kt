@@ -8,8 +8,11 @@ import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
 import com.example.mobile.R
 import com.example.mobile.databinding.FragmentPlayerBinding
+import com.example.mobile.ui.AdMobSupportKt.loadBannerAd
 import com.example.mobile.viewmodel.PlayerViewModel
+import com.google.android.gms.ads.AdView
 import kotlinx.coroutines.launch
+
 
 class PlayerFragment : Fragment() {
     
@@ -17,8 +20,19 @@ class PlayerFragment : Fragment() {
     private val binding get() = _binding!!
     
     private lateinit var viewModel: PlayerViewModel
+
+    private fun initAdMob() {
+        val adView: AdView? = try {
+            binding.adMobBanner
+        } catch (_: Exception) {
+            null
+        }
+
+        adView?.let { loadBannerAd(it) }
+    }
     
     override fun onCreateView(
+
         inflater: LayoutInflater,
         container: ViewGroup?,
         savedInstanceState: Bundle?
@@ -31,7 +45,9 @@ class PlayerFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         
         setupUI()
+        initAdMob()
         observeViewModel()
+
     }
     
     private fun setupUI() {

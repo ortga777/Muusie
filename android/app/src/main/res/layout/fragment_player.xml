@@ -7,6 +7,7 @@
     android:background="@color/background">
 
     <!-- Imagem/Artwork do álbum -->
+
     <ImageView
         android:id="@+id/albumArt"
         android:layout_width="match_parent"
@@ -159,4 +160,10 @@
 
     </LinearLayout>
 
+    <!-- AdMob Banner -->
+    <include
+        android:id="@+id/adMobBanner"
+        layout="@layout/admob_banner" />
+
 </LinearLayout>
+

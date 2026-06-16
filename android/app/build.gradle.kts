@@ -80,6 +80,9 @@ dependencies {
     // Processamento de áudio
     implementation("commons-io:commons-io:2.13.0")
 
+    // AdMob (Banner)
+    implementation("com.google.android.gms:play-services-ads:23.4.0")
+
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
